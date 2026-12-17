@@ -1,13 +1,13 @@
 name = "Indexor"
-filename = "Indexor_neoforge-1.0.4.jar"
+filename = "Indexor_neoforge-1.0.5.jar"
 side = "server"
 
 [download]
 hash-format = "sha1"
-hash = "70e760b3eab9553f17ab7cc493fbb608cbda7cc5"
+hash = "b3c043111caacf8ec5176a3f014d1a5b67885c46"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9731361
+file-id = 10175560
 project-id = 1423454
