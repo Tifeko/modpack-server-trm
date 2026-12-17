@@ -618,6 +618,11 @@ hash = "0ea8ab3c8eebc336062f5e2da28c50f460fdc555913a9a66e4f27972c3a5e1ef"
 metafile = true
 
 [[files]]
+file = "mods/veil.pw.toml"
+hash = "d9936b00bc4f7e70c7f9d13c9d6e7370679668332be11ba2c8dca3427acaa2f8"
+metafile = true
+
+[[files]]
 file = "mods/wavey-capes.pw.toml"
 hash = "215ae0d445df462bd276febe9a4cf7cdd0342ff055d7570fa93d6c87c30c0a3e"
 metafile = true
