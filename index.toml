@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = ".github/workflows/packwiz-modrinth-export.yml"
-hash = "2a34ab7eb95feff352cf1049e4b0e62b54f016410aea73eaff0fe6ddcbc5c85c"
+hash = "395a63f94f007bbe87daaa95c7839484faadb43de74c6248135f1ffd66611c2a"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "e56e9f7b5721fc7e2a8a638a74efcb57e18ca5d5cbb337a487293a7b0020edea"
+hash = "979dccf66630892565738af9815b867baa1c6ffce30f58ced6141016a184799b"
 
 [[files]]
 file = "config/create_submarine-client.toml"
