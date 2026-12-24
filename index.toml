@@ -104,7 +104,7 @@ metafile = true
 
 [[files]]
 file = "mods/bocchud.pw.toml"
-hash = "60fdfdb796c24a047c7283042fb51d0c3937a4ba745c2353cf9a5f73ed24eca5"
+hash = "9a54f9326a3f04edd54d14b43b5dfa8fc00ee199b954df484e591ee750b5b773"
 metafile = true
 
 [[files]]
